@@ -1,5 +1,5 @@
 ---
-title: "Dimitar's blog is here"
+title: "SomeTitle"
 date: 2026-12-20
 ---
 
